@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0;min-height:100vh}body{font-size:15px}h1{font-size:1.5rem}h1::before{content:"> "}h2::before{content:"// "}.big{font-size:1.9rem;font-weight:700;color:var(--green)}.award .big{font-size:1.5rem}
+</style>
+</head>
+<body>
+<title>Nikki's 2026</title>
+<meta name="claude:search" content="Nikki's 2026 year in review as a cyberpunk scrapbook. Seven taped-in pages cover classes, a playable virtual pet, a software certificate and goals for 2027 and 2028. Flip with Back and Next.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap">
+<style>
+/* Layout: one scrapbook page at a time: dark cards, neon tape, handwritten headings */
+:root{--desk:#0b0d17;--paper:#151a2b;--ink:#eef2ff;--purple:#c64bff;--green:#39ff14;--mute:#aab4d4;--grid:#c64bff14;color-scheme:dark}
+body{background:linear-gradient(var(--grid) 1px,#0000 1px) 0 0/28px 28px,linear-gradient(90deg,var(--grid) 1px,#0000 1px) 0 0/28px 28px,var(--desk);color:var(--ink);font:17px/1.55 "JetBrains Mono",ui-monospace,monospace}
+main{max-width:30rem;margin:auto;padding-block:24px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,.big{font-family:"JetBrains Mono",ui-monospace,monospace;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:2rem;color:var(--purple)}p{margin:0}b{color:var(--purple)}
+.deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-block:16px}
+.page{flex:0 0 100%;min-width:0;box-sizing:border-box;scroll-snap-align:start;padding:22px 8px 10px;display:flex}
+.sheet{position:relative;flex:1;min-width:0;min-height:26rem;background:var(--paper);border:1px solid var(--purple);padding:40px 22px;box-shadow:6px 6px 0 var(--green);display:flex;flex-direction:column;justify-content:center;gap:18px;text-align:center;overflow-wrap:anywhere;transform:rotate(-.6deg)}
+.page:nth-child(even) .sheet{transform:rotate(.6deg);border-color:var(--green);box-shadow:6px 6px 0 var(--purple)}
+.sheet::before{content:"";position:absolute;top:-14px;left:50%;width:8rem;height:28px;margin-left:-4rem;background:repeating-linear-gradient(45deg,#c64bffb0 0 8px,#c64bff80 8px 16px);transform:rotate(-3deg)}
+h2{font:700 1.4rem/1.3 "JetBrains Mono",ui-monospace,monospace;color:var(--green)}.big{font-size:2.6rem}
+.note{border:1px dashed var(--mute);padding:12px;color:var(--mute)}
+pre{margin:0;padding:12px;background:var(--desk);color:var(--purple);border-left:3px solid var(--green);font:14px/1.5 ui-monospace,monospace;text-align:left;white-space:pre-wrap}
+.award{border:1px solid var(--purple);outline:1px solid var(--purple);outline-offset:4px;padding:20px 12px;display:grid;gap:10px}
+.award .big{font-size:2rem}
+.seal{align-self:center;width:6rem;height:6rem;background:var(--green);color:var(--desk);clip-path:polygon(25% 3%,75% 3%,100% 50%,75% 97%,25% 97%,0 50%);display:grid;place-items:center;font:700 1.3rem/1.1 "JetBrains Mono",ui-monospace,monospace}
+nav{display:flex;justify-content:space-between;align-items:center;gap:8px}
+button{font:700 1rem "JetBrains Mono",ui-monospace,monospace;background:var(--paper);color:var(--purple);border:1px solid var(--purple);border-radius:4px;padding:10px 20px;cursor:pointer}
+button:disabled{opacity:.4;cursor:default}:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+input{font:inherit;width:9rem;max-width:100%;background:var(--desk);color:var(--ink);border:1px solid var(--purple);border-radius:4px;padding:4px 8px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.acts button{font-size:.9rem;padding:8px 12px}
+.small{font-size:.8rem;color:var(--mute)}#msg{min-height:4.8em;white-space:pre-line}
+.pic{width:7rem;height:7.5rem;align-self:center;flex:none}
+body{font-size:15px}h1{font-size:1.5rem}h1::before{content:"> "}h2::before{content:"// "}.big{font-size:1.9rem;font-weight:700;color:var(--green)}.award .big{font-size:1.5rem}
+</style>
+<main>
+<h1>Nikki's scrapbook</h1>
+<p>Press Next to flip the page.</p>
+<div class="deck" id="deck" tabindex="0" aria-label="Scrapbook pages">
+  <section class="page"><div class="sheet"><p>A year worth keeping</p><div class="big">My 2026</div><p>Classes, one rescued virtual pet, and a certificate.</p></div></section>
+  <section class="page"><div class="sheet"><h2>What I studied</h2><div class="big">Design Patterns<br>&amp; Data Structures</div><p>Learning how to build programs that hold together.</p></div></section>
+  <section class="page"><div class="sheet"><h2>Something I built</h2><svg class="pic" viewBox="0 0 120 120" role="img" aria-label="Drawing of a cat"><path d="M30 55L26 14L50 33Q60 30 70 33L94 14L90 55Q94 92 60 94Q26 92 30 55Z" fill="#0b0d17" stroke="#39ff14" stroke-width="4" stroke-linejoin="round"/><circle cx="46" cy="56" r="6" fill="#c64bff"/><circle cx="74" cy="56" r="6" fill="#c64bff"/><path d="M55 69h10l-5 6zM60 75q-5 8-11 3M60 75q5 8 11 3M40 70L10 64M40 77L12 84M80 70l30-6M80 77l28 7" fill="none" stroke="#eef2ff" stroke-width="3" stroke-linecap="round"/></svg><div class="big">A virtual pet</div><p>My Design Patterns final. I refactored it from a “god object” into a running program.</p><p class="note">A god object is one piece of code that tries to do everything.</p></div></section>
+  <section class="page"><div class="sheet"><h2>The hardest part</h2><p>Breaking apart the god object, which handled almost everything, and making sure all the new classes and design patterns worked together correctly.</p><p><b>State</b><br>How the pet behaves asleep or awake</p><p><b>Observer</b><br>Mood alerts that watch the pet's stats</p><p><b>Decorator</b><br>Combining clothes on the pet</p><p class="note">I also had to think about how one action affects several stats.</p></div></section>
+  <section class="page"><div class="sheet"><h2>Try my virtual pet</h2><svg class="pic" viewBox="0 0 120 130" role="img" aria-label="Drawing of a dog"><path d="M34 34Q60 18 86 34Q98 62 84 88Q60 108 36 88Q22 62 34 34Z" fill="#0b0d17" stroke="#c64bff" stroke-width="4"/><path d="M36 33Q8 30 12 76Q24 88 34 62M84 33Q112 30 108 76Q96 88 86 62" fill="#0b0d17" stroke="#c64bff" stroke-width="4" stroke-linejoin="round"/><circle cx="46" cy="55" r="5" fill="#39ff14"/><circle cx="74" cy="55" r="5" fill="#39ff14"/><ellipse cx="60" cy="70" rx="9" ry="6" fill="#eef2ff"/><path d="M60 76v7M48 82q12 10 24 0" fill="none" stroke="#eef2ff" stroke-width="3" stroke-linecap="round"/><path id="d-hat" style="display:none" d="M38 30L60 2L82 30Z" fill="#39ff14"/><path id="d-sweater" style="display:none" d="M32 98Q60 114 88 98L98 128H22Z" fill="#39ff14"/></svg>
+<label>Pet name <input id="pname" value="Pixel" maxlength="16"></label>
+<pre id="stats"></pre>
+<div class="acts"><button data-a="feed">Feed</button><button data-a="play">Play</button><button data-a="water">Water</button><button data-a="sleep">Sleep</button><button data-a="wake">Wake up</button><button data-a="hat">Hat</button><button data-a="sweater">Sweater</button><button data-a="reset">Start over</button></div>
+<p id="msg" role="status"></p><p id="look"></p><p class="small">A web version of my Java project, made with AI help.</p></div></section>
+  <section class="page"><div class="sheet party"><h2>Achievement unlocked!</h2><div class="award"><p>I earned my</p><div class="big">Career and Technical Certificate</div><p><b>Software Application</b></p></div><div class="seal" aria-hidden="true"><span>★<br>2026</span></div></div></section>
+  <section class="page"><div class="sheet"><h2>What's next</h2><p><b>Next semester:</b> Interactive Program Design and Software Development Process</p><p><b>End of 2027:</b> only 2 classes left, plus two more certificates:<br>Career and Technical Certificate in Web Design<br>Certificate of Technical Studies in Programming for Digital Gaming</p><p><b>Spring 2028:</b> my AAS in Software Development</p><div class="big">To be continued</div></div></section>
+</div>
+<nav><button id="prev">Back</button><span id="count" aria-live="polite"></span><button id="next">Next</button></nav>
+</main>
+<script>
+const d=document.getElementById('deck'),prev=document.getElementById('prev'),next=document.getElementById('next');
+let n=0;
+function show(){document.getElementById('count').textContent='Page '+(n+1)+' of '+d.children.length;prev.disabled=n===0;next.textContent=n===d.children.length-1?'Back to start':'Next'}
+function go(i){d.scrollTo({left:i*d.clientWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+d.onscroll=()=>{n=Math.round(d.scrollLeft/d.clientWidth);show()};
+prev.onclick=()=>go(n-1);next.onclick=()=>go(n===d.children.length-1?0:n+1);
+// Web version of Pet.java, the state classes, MoodAlert and the decorators
+let pet,asleep,clothes;
+const $=id=>document.getElementById(id);
+const petName=()=>$('pname').value.trim()||'Your pet';
+function newPet(){pet={hunger:50,happiness:50,energy:50,thirst:50};asleep=false;clothes=[];draw('')}
+function draw(message){
+  for(const c of ['hat','sweater'])$('d-'+c).style.display=clothes.includes(c)?'':'none';
+  $('stats').textContent=`Hunger: ${pet.hunger} | Happiness: ${pet.happiness}\nEnergy: ${pet.energy} | Thirst: ${pet.thirst}\nState: ${asleep?'Sleeping':'Awake'}`;
+  $('msg').textContent=message;
+  $('look').textContent=petName()+' is a cute pet'+(clothes.length?' wearing a '+clothes.join(' and a '):'')+'.';
+}
+function alerts(){
+  const a=[];
+  if(pet.hunger>=80)a.push('Alert: '+petName()+' is very hungry!');
+  if(pet.thirst>=80)a.push('Alert: '+petName()+' is very thirsty!');
+  if(pet.energy<=20)a.push('Alert: '+petName()+' is very tired!');
+  return a;
+}
+function act(a){
+  const name=petName();
+  if(a==='reset')return newPet();
+  if(a==='sleep'){asleep=true;pet.energy=100;return draw(name+' is going to sleep now.')}
+  if(a==='wake'){asleep=false;return draw(name+' is waking up now.')}
+  if(a==='hat'||a==='sweater'){
+    if(clothes.includes(a))return draw(name+' already has a '+a+' on.');
+    clothes.push(a);return draw('You put a '+a+' on '+name+'!');
+  }
+  if(asleep)return draw("You can't "+a+" a pet while it's sleeping.".replace('a pet',a==='play'?'with a pet':'a pet'));
+  let done;
+  if(a==='feed'){pet.hunger=Math.max(0,pet.hunger-15);pet.happiness=Math.min(100,pet.happiness+5);done='You fed '+name+'.'}
+  if(a==='water'){pet.thirst=Math.max(0,pet.thirst-15);done='You gave '+name+' water.'}
+  if(a==='play'){pet.happiness=Math.min(100,pet.happiness+20);pet.energy=Math.max(0,pet.energy-15);pet.thirst=Math.min(100,pet.thirst+10);pet.hunger=Math.min(100,pet.hunger+10);done='You played with '+name+'.'}
+  draw([done,...alerts()].join('\n'));
+}
+document.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>act(b.dataset.a));
+$('pname').oninput=()=>draw('');
+$('pname').onkeydown=e=>e.stopPropagation();
+newPet();
+show();
+</script>
+</body>
+</html>
